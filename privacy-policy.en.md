@@ -3,12 +3,15 @@
 [日本語版はこちら](https://noxyako.github.io/coin-pusher-legal/)
 
 Effective date: November 21, 2026
+Last updated: December 30, 2026 (added Firebase Crashlytics and Firebase Analytics)
 
 This policy explains how the developer of Coin Pusher Voyage (the "App") handles information about its users.
 
 ## 1. Information the developer collects
 
-The developer does not collect personal information. The developer does not run any servers, and the App does not send any information to the developer.
+The developer does not collect information that identifies you, such as your name or email address. The developer does not run any servers.
+
+To find and fix problems and improve the App, the App uses Firebase Crashlytics (crash reports) and Firebase Analytics (usage statistics) described in section 2. This information is sent to Google's services, and the developer only views it as reports and aggregated statistics that do not identify you.
 
 Your game progress (coins, level, records, prizes, settings, etc.) is stored only on your device. It is deleted when you uninstall the App.
 
@@ -23,6 +26,20 @@ The App uses the following third-party services. Each service handles informatio
 - Recipient: Google LLC (United States)
 - Google Privacy Policy: https://policies.google.com/privacy
 - How Google uses data in ads: https://policies.google.com/technologies/partner-sites
+
+### Firebase Crashlytics (crash reports)
+
+- Information: what was happening when the App crashed (where it stopped), device information (model, OS version, language, etc.), app version, and the Firebase installation ID (an identifier assigned to each app installation)
+- Purpose: finding and fixing problems
+- Recipient: Google LLC (United States)
+- Firebase privacy and security: https://firebase.google.com/support/privacy
+
+### Firebase Analytics (usage statistics)
+
+- Information: in-app activity (stage starts and clears with times, boss battle results, how often video ads are watched, tutorial completion, etc.), device information (model, OS version, language, etc.), approximate region, and the app instance ID (an identifier assigned to each app installation). The advertising ID is not sent
+- Purpose: understanding how the App is played to improve game balance and usability
+- Recipient: Google LLC (United States)
+- Not collected from users in regions where consent is required, such as the EEA, the United Kingdom and Switzerland
 
 ### Google Play Games Services (online rankings, only if you sign in)
 
